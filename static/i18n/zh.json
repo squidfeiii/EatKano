@@ -31,16 +31,11 @@
   "home": "主页",
   "rank": "排行",
   "repo": "仓库",
-  "text-level-1": "´_>`
-",
-  "text-level-2": "╮(‵▽′)╭
-",
-  "text-level-3": "ヾ(^▽^*)))
-",
-  "text-level-4": "٩(๑^o^๑)۶
-",
-  "text-level-5": " (-^〇^-) 
-",
+  "text-level-1": "´_>`",
+  "text-level-2": "╮(‵▽′)╭",
+  "text-level-3": "ヾ(^▽^*)))",
+  "text-level-4": "٩(๑^o^๑)۶",
+  "text-level-5": " (-^〇^-) ",
   "time-over": "时间到",
   "rank-title": "jzjzjz-排行榜",
   "query-record": "查询记录",
